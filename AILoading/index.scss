@@ -1,0 +1,51 @@
+.AILoading {
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: inline-block;
+  &.AILoading-idle {
+    width: 28px;
+    height: 28px;
+    background-image: url('./ai_idle.png');
+    animation: frames-ai-idle 2s steps(48) infinite;
+  }
+  &.AILoading-gc {
+    width: 40px;
+    height: 40px;
+    background-image: url('./ai_gc.png');
+    animation: frames-ai-gc 2s steps(48) infinite;
+  }
+}
+
+@keyframes frames-ai-gc {
+  from {
+    background-position: 0px;
+  }
+  to {
+    background-position: -1920px;
+  }
+}
+
+@keyframes frames-ai-idle {
+  from {
+    background-position: 0px;
+  }
+  to {
+    background-position: -1344px;
+  }
+}
+
+.AILoadingRota {
+  width: 40px;
+  animation: rotate 0.9s linear infinite forwards;
+  > img {
+    width: 100%;
+  }
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

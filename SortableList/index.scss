@@ -1,0 +1,9 @@
+.SortableList {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.SortableItem {
+  content-visibility: auto;
+}

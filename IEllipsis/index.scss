@@ -1,0 +1,13 @@
+.IEllipsis,
+.IEllipsisTtile {
+  overflow: hidden;
+  display: inline-block;
+  word-break: break-all;
+  width: 100%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.width-wrap {
+  position: relative;
+  display: inline-block;
+}

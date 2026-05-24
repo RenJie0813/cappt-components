@@ -1,0 +1,74 @@
+.InfiniteScrollScale {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  &::before {
+    position: absolute;
+    display: block;
+    content: '';
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+  &-light {
+    &::before {
+      background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.3) 0%,
+        rgba(255, 255, 255, 0.6) 50%,
+        rgba(255, 255, 255, 1) 90%,
+        rgba(255, 255, 255, 1) 100%
+      );
+    }
+  }
+  &-dark {
+    &::before {
+      background: linear-gradient(
+        90deg,
+        #000000 0%,
+        rgba(34, 47, 64, 0.2) 15%,
+        transparent 20%,
+        transparent 50%,
+        transparent 80%,
+        rgba(34, 47, 64, 0.2) 85%,
+        #000000 100%
+      );
+    }
+  }
+  &-grey-white {
+    &::before {
+      background: radial-gradient(
+        circle,
+        rgba(#f2f3f7, 0) 0%,
+        rgba(#f2f3f7, 0) 20%,
+        rgba(#f2f3f7, 1) 90%,
+        rgba(#f2f3f7, 1) 100%
+      );
+    }
+  }
+  .InfiniteScrollLine:last-of-type {
+    margin-left: -13%;
+  }
+}
+.InfiniteScrollLine {
+  min-width: 100%;
+  width: fit-content;
+  &-left {
+    animation: HorizontalScroll0 100s linear infinite;
+  }
+  &-right {
+    animation: HorizontalScroll0 100s linear infinite reverse;
+  }
+  @keyframes HorizontalScroll0 {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}

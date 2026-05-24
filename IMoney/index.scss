@@ -1,0 +1,10 @@
+.IMoney {
+  font-size: 14px;
+  display: inline-block;
+  font-weight: 500;
+  color: var(--text-1);
+
+  > .money-integer {
+    font-size: 28px;
+  }
+}

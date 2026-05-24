@@ -1,0 +1,40 @@
+.CDropdownTranslucent {
+  display: inline-block;
+  border-radius: 8px;
+  background-color: var(--bg-6);
+  backdrop-filter: blur(8px);
+  color: var(--color-level5-home);
+  border: 1px solid var(--line-4);
+  padding: 9px 16px;
+  cursor: pointer;
+
+  > svg {
+    transition: all 0.3s;
+  }
+
+  &:hover {
+    > svg {
+      transform: rotate(-180deg);
+    }
+  }
+}
+
+.CDropdownTranslucent-overlay {
+  > ul.ant-dropdown-menu {
+    background-color: var(--bg-6);
+    backdrop-filter: blur(8px);
+
+    > li {
+      height: 40px;
+      padding: 5px 18px;
+
+      > span {
+        color: var(--white);
+      }
+    }
+
+    .ant-dropdown-menu-item-active.ant-dropdown-menu-item {
+      background-color: var(--bg-6);
+    }
+  }
+}

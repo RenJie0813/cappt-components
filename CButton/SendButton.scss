@@ -1,0 +1,30 @@
+.SendButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  color: var(--black);
+  background: var(--bg-9);
+  cursor: pointer;
+  &:hover {
+    background: var(--bg-10);
+  }
+  &:active {
+    background: var(--bg-11);
+  }
+
+  &-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    &:hover {
+      background: var(--bg-9);
+    }
+  }
+
+  > svg {
+    width: 18px;
+    height: 18px;
+  }
+}

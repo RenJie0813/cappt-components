@@ -1,0 +1,70 @@
+div.CDropdown-overlay.ant-dropdown,
+div.CDropdown-root.ant-dropdown-menu-submenu {
+  ul {
+    padding: 8px;
+    min-width: 120px;
+    max-height: 400px;
+    border-radius: var(--radius-lg);
+    overflow: auto;
+    scrollbar-width: none;
+    background-color: var(--bg-1);
+    box-shadow: var(--shadow-lg);
+
+    > li {
+      & + .ant-dropdown-menu-item,
+      & + .ant-dropdown-menu-submenu {
+        margin-top: 2px;
+      }
+
+      &.ant-dropdown-menu-item,
+      &.ant-dropdown-menu-submenu .ant-dropdown-menu-submenu-title {
+        align-items: center;
+        padding: 6px 8px;
+        font-size: 12px;
+        color: var(--text-1);
+        border-radius: 6px;
+
+        &:hover {
+          background: var(--bg-5);
+        }
+      }
+
+      &.ant-dropdown-menu-item-disabled,
+      &.ant-dropdown-menu-submenu-disabled .ant-dropdown-menu-submenu-title {
+        color: var(--text-3);
+      }
+
+      &.ant-dropdown-menu-item.ant-dropdown-menu-item-selected {
+        font-weight: 600;
+        background: var(--bg-2) url(~@/assets/workspace/Check.svg) no-repeat calc(100% - 8px) center/14px;
+        transition: none;
+        padding-inline-end: 24px;
+      }
+
+      &.ant-dropdown-menu-submenu .ant-dropdown-menu-submenu-title {
+        padding-inline-end: 24px;
+      }
+
+      &.ant-dropdown-menu-item-divider {
+        margin: 4px 6px;
+      }
+
+      .ant-dropdown-menu-item-icon {
+        width: 16px;
+        height: 16px;
+        margin-inline-end: 4px;
+      }
+    }
+  }
+
+  &.CDropdown-outlined {
+    > ul {
+      outline: 1px solid var(--line-1);
+    }
+  }
+  &.CDropdown-bordered {
+    > ul {
+      border: 1px solid var(--line-1);
+    }
+  }
+}

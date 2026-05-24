@@ -1,0 +1,31 @@
+.ArrowSlide {
+  .ArrowSlide-inner {
+    width: 100%;
+    overflow: hidden;
+    .ArrowSlide-wrapper {
+      transition: all 0.3s;
+      .ArrowSlide-item {
+        flex: 1;
+      }
+    }
+  }
+  > button {
+    flex-shrink: 0;
+    cursor: pointer;
+    border: 0;
+    outline: 0;
+    padding: 3px;
+    display: flex;
+    background: transparent;
+    &.right {
+      transform: rotate(180deg);
+    }
+    > svg {
+      width: 14px;
+      height: 14px;
+    }
+    &[disabled] {
+      cursor: not-allowed;
+    }
+  }
+}

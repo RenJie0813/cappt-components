@@ -1,0 +1,50 @@
+.CCarouselScale {
+  width: 1320px;
+  max-width: 100%;
+  // overflow: hidden;
+  height: 320px;
+  position: relative;
+  z-index: 1;
+  margin: 50px auto 0;
+  user-select: none;
+
+  .CCarouselScale-arrow {
+    position: absolute;
+    left: 0%;
+    top: 50%;
+    transform: translate(0%, -50%);
+    color: var(--text-1);
+    z-index: 101;
+    background-color: var(--bg-1);
+    border-radius: 30px;
+    width: 56px;
+    height: 56px;
+    padding: 18px;
+    border: 1px solid var(--line-2);
+    cursor: pointer;
+    &:nth-of-type(2) {
+      left: auto;
+      right: 0%;
+      transform: translate(0%, -50%) rotate(180deg);
+    }
+    @media screen and (max-width: 768px) {
+      display: none;
+    }
+  }
+  &.CCarouselScale-drag {
+    .CCarouselScaleItem {
+      transition: none;
+    }
+  }
+}
+.CCarouselScaleItem {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 80%;
+  height: 100%;
+  box-shadow: 0 50px 50px rgba(12, 19, 42, 0.08);
+  border: 1px solid var(--line-1);
+  border-radius: 28px;
+  transition: 0.3s;
+}

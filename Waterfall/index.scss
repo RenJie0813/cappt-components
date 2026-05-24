@@ -1,0 +1,23 @@
+.Waterfall {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  .Waterfall-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .Waterfall-item {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,33 @@
+.AITabs.ant-tabs {
+  height: 100%;
+  .ant-tabs-nav {
+    padding: 0 16px;
+    margin: 0;
+    &::before {
+      border-bottom-color: var(--line-1);
+    }
+    .ant-tabs-nav-list {
+      .ant-tabs-ink-bar {
+        border-radius: 1px;
+      }
+      .ant-tabs-tab {
+        color: var(--text-2);
+        &.ant-tabs-tab-active {
+          .ant-tabs-tab-btn {
+            color: var(--text-1);
+            font-weight: 600;
+            text-shadow: none;
+          }
+        }
+      }
+    }
+  }
+  .ant-tabs-content-holder {
+    .ant-tabs-content {
+      height: 100%;
+      .ant-tabs-tabpane {
+        height: 100%;
+      }
+    }
+  }
+}

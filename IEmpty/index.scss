@@ -1,0 +1,14 @@
+.IEmpty {
+  margin: 0 auto;
+  padding: 60px 0;
+  // .ant-empty-image {
+  //   height: 174px;
+  // }
+  .ant-empty-description {
+    font-size: 14px;
+    color: var(--text-2);
+  }
+}
+.IEmpty.ant-empty .ant-empty-image {
+  height: 140px;
+}

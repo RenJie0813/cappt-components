@@ -1,0 +1,92 @@
+.CCarousel {
+  &.CCarousel-horizontal {
+    > .slick-slider {
+      height: 100%;
+      > .slick-list {
+        height: 100%;
+        > .slick-track {
+          width: unset !important;
+          height: 100%;
+          display: flex;
+          > .slick-slide {
+            height: 100%;
+            flex-shrink: 0;
+            > div {
+              height: 100%;
+              display: flex;
+            }
+          }
+        }
+      }
+    }
+  }
+  > .slick-slider {
+    > .slick-arrow {
+      margin-top: 0;
+      transform: translateY(-50%);
+      color: var(--text-1);
+      z-index: 1;
+      width: fit-content;
+      height: fit-content;
+      opacity: 1;
+      user-select: none;
+      &::after {
+        display: none;
+      }
+      &:hover {
+        color: var(--text-1);
+      }
+      &.slick-disabled {
+        cursor: not-allowed;
+        color: var(--text-4);
+      }
+      &.slick-prev {
+        left: 12px;
+      }
+      &.slick-next {
+        right: 12px;
+      }
+      > .CCarousel-arrow {
+        width: 40px;
+        height: 40px;
+        background-color: #fff;
+        border: 1px solid var(--line-2);
+        box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.1);
+        border-radius: 50%;
+        > svg {
+          width: 46.7%;
+          height: 46.7%;
+          fill: currentColor;
+        }
+      }
+    }
+    > .slick-dots {
+      transform: translateY(30px);
+      > li {
+        width: 6px;
+        height: 6px;
+
+        > button {
+          height: 6px;
+          border-radius: 50%;
+          background-color: var(--bg-16);
+          opacity: 0.1;
+        }
+      }
+      .slick-active {
+        width: 6px;
+        &::after {
+          width: 6px;
+          height: 6px;
+          background-color: var(--bg-16);
+        }
+        > button {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background-color: var(--bg-16);
+        }
+      }
+    }
+  }
+}

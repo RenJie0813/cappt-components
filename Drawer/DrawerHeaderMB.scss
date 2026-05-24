@@ -1,0 +1,16 @@
+.DrawerHeaderMB {
+  display: flex;
+  height: 56px;
+  padding: 16px;
+  align-items: center;
+  > svg,
+  &-children {
+    width: 24px;
+    height: 24px;
+  }
+
+  &-title {
+    flex: 1;
+    text-align: center;
+  }
+}

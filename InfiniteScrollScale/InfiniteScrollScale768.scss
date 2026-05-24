@@ -1,0 +1,9 @@
+.InfiniteScrollScale768 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  .InfiniteScrollLine:last-of-type {
+    margin-left: -13%;
+  }
+}

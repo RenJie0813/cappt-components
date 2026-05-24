@@ -1,0 +1,16 @@
+.IProgress {
+  height: 6px;
+  padding: 1px;
+  overflow: hidden;
+  background-color: var(--text-4);
+  border-radius: 2px;
+  .IProgress-fg {
+    display: block;
+    width: 0px;
+    height: 100%;
+    background-color: var(--red);
+    border-radius: 4px;
+    transition: all 0.5s;
+    content: '';
+  }
+}

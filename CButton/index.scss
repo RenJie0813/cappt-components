@@ -1,0 +1,266 @@
+.CButton {
+  position: relative;
+  // min-width: 80px;
+  font-size: 14px;
+  padding: 8px 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.1s;
+  color: var(--black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+
+    @media (max-width: 768px) {
+      will-change: opacity;
+    }
+  }
+  + .CButton {
+    margin-left: 12px;
+  }
+  &.CButton-size-less {
+    font-size: 12px;
+    padding: 6px 14px;
+    min-width: 72px;
+  }
+  &.CButton-size-small {
+    font-size: 12px;
+    padding: 6px 14px;
+    min-width: 76px;
+  }
+  &.CButton-size-middle {
+    font-size: 14px;
+    padding: 8.5px 18px;
+    min-width: 80px;
+  }
+  &.CButton-size-large {
+    font-size: 14px;
+    padding: 10.5px 24px;
+    border-radius: 10px;
+    min-width: 84px;
+  }
+
+  &.CButton-yellow {
+    color: var(--black);
+    background: var(--bg-9);
+    &:hover {
+      background: var(--bg-10);
+    }
+    &:active {
+      background: var(--bg-11);
+    }
+  }
+  &.CButton-red {
+    color: var(--white);
+    background: var(--red);
+    &:hover {
+      background: var(--red-hover);
+    }
+    &:active {
+      background: var(--red-press);
+    }
+  }
+  &.CButton-white {
+    color: var(--text-1);
+    background: var(--bg-1);
+    border: 1px solid var(--line-2);
+
+    // &:hover {
+    //   background: var(--bg-5);
+    // }
+
+    //只在pc端设置hover效果，避免移动端点击按钮，浏览器会把点击事件当作 hover 状态，且不会自动移除 hover，导致样式一直保留，目前只在white模式添加此媒体查询，按理每个模式按钮都该增加此媒体查询
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        background: var(--bg-5);
+      }
+    }
+    &:active {
+      background: var(--bg-6);
+    }
+  }
+  &.CButton-white-red {
+    color: var(--red);
+    background: var(--bg-1);
+    border: 1px solid var(--red-bg-3);
+    &:hover {
+      background: var(--red-bg-2);
+    }
+    &:active {
+      background: var(--red-bg-3);
+    }
+  }
+  &.CButton-transparent {
+    color: var(--text-1);
+    background: transparent;
+    &:hover {
+      background: var(--bg-5);
+    }
+    &:active {
+      background: var(--bg-6);
+    }
+  }
+  &.CButton-transparent-white {
+    color: var(--white);
+    background: transparent;
+    &:hover {
+      background: var(--bg-7);
+    }
+    &:active {
+      background: var(--bg-7);
+    }
+  }
+  &.CButton-transparent-white-mb {
+    color: var(--white);
+    background: transparent;
+    opacity: 1;
+    // &:active {
+    //   opacity: 0.5;
+    // }
+  }
+  &.CButton-transparent-white-bg-mb {
+    color: var(--white);
+    background: transparent;
+    &:active {
+      background: var(--bg-7);
+    }
+  }
+  &.CButton-ghost {
+    color: var(--white);
+    background: var(--bg-7);
+    &:hover {
+      background: var(--bg-8);
+    }
+    &:active {
+      background: var(--bg-8);
+    }
+  }
+  &.CButton-grey {
+    color: var(--black);
+    background: var(--bg-6);
+    &:hover {
+      background: var(--bg-7);
+    }
+    &:active {
+      background: var(--bg-8);
+    }
+  }
+  &.CButton-link {
+    background: transparent;
+  }
+  &.CButton-black {
+    color: var(--brand);
+    background: var(--text-1);
+    &:hover {
+      background: var(--black);
+    }
+    &:active {
+      background: var(--black);
+    }
+  }
+
+  &.CButton-shape-round {
+    border-radius: 100px;
+  }
+  &.CButton-shape-circle {
+    padding: 6px;
+    border-radius: 100px;
+    min-width: 0;
+  }
+  &.CButton-shape-icon {
+    border-radius: 6px;
+    padding: 7px;
+    line-height: 1;
+    min-width: 0;
+    > svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+
+.CButtonDropdown {
+  padding-right: 38px;
+  > .CButtonDropdown-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 32px;
+    height: 100%;
+    padding: 4px;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+
+    &:after {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: url('../../assets/svg/ic_arrow_down_12.svg') no-repeat center;
+      transition: all 0.2s;
+      content: '';
+      filter: invert(1);
+    }
+
+    &:hover {
+      &:after {
+        transform: rotate(-180deg);
+      }
+    }
+  }
+}
+
+.StopButton {
+  color: var(--text-6);
+  cursor: pointer;
+
+  &:hover {
+    color: var(--text-5);
+  }
+}
+
+.StopButtonBlack {
+  background: rgba(240, 241, 242, 1);
+  width: 70px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-1);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  position: absolute;
+
+  > svg {
+    margin-right: 5px;
+  }
+}
+
+.StopButtonBlackMB {
+  width: 78px;
+  height: 40px;
+  border-radius: 22px;
+  background: var(--bg-14);
+  box-shadow: 0px 8px 24px 0px var(--bg-13);
+  font-size: 14px;
+  color: var(--text-5);
+  padding: 10px 16px;
+  white-space: nowrap;
+
+  > svg {
+    color: var(--text-6);
+    flex-shrink: 0;
+    margin-left: 4px;
+    margin-right: 0;
+  }
+}

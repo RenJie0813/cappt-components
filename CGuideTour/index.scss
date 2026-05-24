@@ -1,0 +1,53 @@
+#root {
+  .cappt-guide {
+    max-width: 300px;
+    color: var(--text-5);
+    &:hover {
+      box-shadow: 0 8px 32px 0 rgba(3, 7, 26, 0.08);
+    }
+
+    .ant-tour-header {
+      padding: 20px 20px 4px 20px;
+      font-size: 14px;
+      .ant-tour-title {
+        font-weight: 500;
+      }
+    }
+    .ant-tour-description {
+      padding: 0px 20px 20px 20px;
+      font-size: 12px;
+      font-weight: 400;
+    }
+    .ant-tour-footer {
+      padding: 8px 16px 16px 20px;
+      .ant-tour-buttons {
+        padding-right: 4px;
+        > button {
+          background: transparent;
+          box-shadow: none;
+          border: none;
+          width: 32px;
+        }
+      }
+    }
+    .cappt-guide-nextButton,
+    .cappt-guide-prevButton {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      background-color: white;
+      flex-shrink: 0;
+    }
+    .cappt-guide-prevButton {
+      background-color: transparent;
+      border: 1px solid var(--text-5);
+    }
+  }
+  .CGuideTour-site {
+    position: fixed;
+    transform: translateX(-50%) translateY(-50%);
+  }
+}

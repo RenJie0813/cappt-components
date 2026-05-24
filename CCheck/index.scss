@@ -1,0 +1,29 @@
+.CCheck {
+  flex-wrap: wrap;
+  gap: 6px;
+
+  > .CCheck-item {
+    font-size: 12px;
+    height: 30px;
+    padding: 0 14px;
+    border-radius: 6px;
+    color: var(--text-2);
+    flex-shrink: 0;
+    transition: all 0.15s;
+    cursor: pointer;
+
+    > svg {
+      margin-right: 5px;
+    }
+
+    &.check {
+      background: var(--bg-6);
+      color: var(--text-1);
+      font-weight: 500;
+    }
+
+    &:hover {
+      background: var(--bg-6);
+    }
+  }
+}

@@ -1,0 +1,17 @@
+div.ant-dropdown.CDropdownCheckGroup-overlay {
+  .ant-dropdown-menu-item-group-list {
+    margin: 0;
+  }
+}
+
+.CDropdownCheckGroup-trigger {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-2);
+  font-size: 12px;
+
+  > span {
+    color: var(--text-1);
+    font-weight: 500;
+  }
+}

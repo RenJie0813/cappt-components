@@ -1,0 +1,26 @@
+.PPTDownloadTip {
+  padding: 40px 20px;
+  font-weight: 500;
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  text-align: center;
+  > p {
+    margin: 12px 0 40px;
+  }
+  .PPTDownloadTip-btns {
+    gap: 12px;
+    .CButton {
+      flex: 1;
+      position: relative;
+      > .tip {
+        position: absolute;
+        left: -1px;
+        top: -12px;
+        line-height: 22px;
+        padding: 0 7px;
+        border-radius: 8px 2px;
+        background: var(--bg-9);
+      }
+    }
+  }
+}

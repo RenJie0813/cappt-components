@@ -1,0 +1,52 @@
+.TabsFloat {
+  .TabsFloat-tabs {
+    > .ant-tabs-nav {
+      margin-bottom: 24px;
+      &::before {
+        border-bottom: 1px solid var(--line-1);
+      }
+
+      .ant-tabs-tab {
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--text-2);
+
+        > .ant-tabs-tab-btn {
+          font-size: inherit;
+        }
+
+        &:hover {
+          color: var(--text-1);
+        }
+
+        > .ant-tabs-tab-btn:focus {
+          color: inherit;
+        }
+
+        &.ant-tabs-tab-active {
+          > .ant-tabs-tab-btn {
+            color: var(--text-1);
+          }
+        }
+
+        & + .ant-tabs-tab {
+          margin-left: 100px;
+        }
+      }
+    }
+  }
+  .TabsFloat-tab {
+    opacity: 1;
+    transition: all 0.4s;
+
+    &.hide-down {
+      opacity: 0;
+      transform: translateY(100px);
+    }
+
+    &.show-up {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

@@ -1,0 +1,78 @@
+.ScrollSticky {
+  margin-top: 40px;
+  .sticky-img {
+    position: sticky;
+    transition: opacity 0.3s;
+    pointer-events: none;
+
+    .sticky-img-wrapper {
+      position: absolute;
+      top: 0;
+      left: 45%;
+      height: 100%;
+      opacity: 0;
+      &.lazy-load-image-loaded {
+        transition: opacity 0.7s, filter 0.3s;
+      }
+
+      &.img-current-index {
+        opacity: 1;
+      }
+
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+      }
+    }
+  }
+
+  .scroll-box {
+    text-align: left;
+    width: 450px;
+    position: relative;
+    max-width: 45%;
+
+    .sticky-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+}
+
+.ScrollSticky768 {
+  margin-top: 40px;
+  height: 3550px;
+  // max-width: calc(100% - 48px);
+  width: 100%;
+  // min-width: calc(var(--content-min-width) - 60px);
+
+  .sticky-box {
+    position: sticky;
+    top: 100px;
+    height: 600px;
+    .sticky-item {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      opacity: 0;
+      text-align: center;
+      > img {
+        // height: 400px;
+        max-width: 100%;
+        border-radius: 16px;
+        overflow: hidden;
+      }
+      > div {
+        text-align: left;
+        margin-top: 50px;
+        .text1-24 {
+          margin-bottom: 12px;
+        }
+      }
+    }
+  }
+}

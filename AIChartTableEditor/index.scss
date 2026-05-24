@@ -1,0 +1,14 @@
+.AiChartTableEditor {
+    padding: 12px 24px;
+
+    .table-container {
+        border-radius: 12px;
+        border: 1px solid #EBEDF2;
+        background-color: var(--bg-1);
+
+        .title {
+            padding: 3px 12px;
+            border-bottom: 1px solid #EBEDF2;
+        }
+    }
+}

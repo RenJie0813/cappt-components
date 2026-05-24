@@ -1,0 +1,5 @@
+.AutoTextarea {
+  &::placeholder {
+    color: var(--text-3);
+  }
+}

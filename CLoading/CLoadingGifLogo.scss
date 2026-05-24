@@ -1,0 +1,18 @@
+.CLoadingGifLogo {
+  position: relative;
+  transform-origin: top left;
+  min-height: 168px;
+  flex: 1;
+  overflow: hidden;
+
+  .CLoadingGifLogo-text {
+    padding: 10px 14px;
+    white-space: nowrap;
+    position: absolute;
+    top: 18px;
+    left: 0;
+    right: 0;
+    width: fit-content;
+    margin: 0 auto;
+  }
+}

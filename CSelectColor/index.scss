@@ -1,0 +1,212 @@
+.CSelectInput {
+  min-width: 80px;
+  border-radius: 8px;
+  border: 1px solid var(--line-2);
+  padding: 0 12px;
+  height: 32px;
+  color: var(--text-1);
+  cursor: pointer;
+  position: relative;
+
+  &.CSelectInput-selected {
+    background: var(--bg-2);
+  }
+
+  >span.CSelectInput-title {
+    margin-right: 12px;
+  }
+
+  .select-result-start {
+    margin-right: 4px;
+  }
+
+  .CSelectInput-close {
+    position: absolute;
+    right: -5px;
+    top: -5px;
+    display: none;
+    background: white;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+
+    >svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  &:hover {
+    background: var(--bg-2);
+
+    .CSelectInput-close {
+      display: block;
+    }
+  }
+}
+
+.CCheckSelect {
+  .select-result {
+    // background: var(--bg-5);
+    border-radius: 4px;
+    padding: 0 6px;
+    font-size: 12px;
+    color: var(--text-1);
+    font-weight: 500;
+  }
+
+  &-mb {
+    .select-result{
+      padding: 0;
+    }
+
+    .CSelectInput-close{
+      display: block;
+    }
+  }
+}
+
+.CheckSelectPopver {
+  box-sizing: content-box;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  overflow: hidden;
+  width: 140px;
+
+  .CheckSelectPopver-item {
+    height: 32px;
+    cursor: pointer;
+    min-width: 124px;
+    margin: 2px 0;
+    padding: 0 8px;
+    overflow: hidden;
+    border-radius: 6px;
+    color: var(--text-2);
+    font-size: 12px;
+
+    &:hover {
+      background: var(--bg-6);
+    }
+  }
+
+  .CheckSelectPopver-item-selected {
+    background: var(--bg-6);
+    color: var(--text-1);
+    font-weight: 500;
+  }
+
+  &.CheckSelectPopver-long {
+    width: 300px;
+
+    .CheckSelectPopver-item {
+      margin-right: 16px;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 1px;
+      height: calc(100% - 16px);
+      top: 8px;
+      left: calc(50% - 8px);
+      background: var(--line-1);
+      border-radius: 10px;
+      display: block;
+    }
+  }
+}
+
+.CSelectColor {
+  .select-result {
+    >span {
+      outline: 2px solid var(--bg-1);
+      border-radius: 50%;
+      display: inline-block;
+      padding: 7px;
+      position: relative;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 1px solid var(--line-2);
+      }
+
+      +span {
+        margin-left: -4px;
+      }
+    }
+
+    .title {
+      margin-left: 0;
+      margin-right: 6px;
+      outline: none;
+      padding: 0 6px;
+      &::before {
+        content: '';
+        display: none;
+      }
+    }
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &-mb {
+    .CSelectInput-close{
+      display: block;
+    }
+  }
+}
+
+.ColorSelectPopver {
+  padding: 6px 8px;
+  overflow: hidden;
+
+  .ColorSelectPopver-item {
+    height: 32px;
+    cursor: pointer;
+    min-width: 124px;
+    margin: 4px 0;
+    padding: 0 12px;
+    overflow: hidden;
+    border-radius: 8px;
+    color: var(--text-2);
+    font-size: 12px;
+
+    &:hover {
+      background: var(--bg-6);
+    }
+
+    .ColorSelectPopver-item-dot {
+      height: 12px;
+      width: 12px;
+      margin-right: 6px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid #d9d9d9;
+    }
+  }
+
+  .ColorSelectPopver-item-selected {
+    background: var(--bg-6);
+    font-weight: 500;
+    color: var(--text-1);
+  }
+}
+
+div.CAllColor-dot {
+  height: 12px;
+  width: 12px;
+  margin-right: 6px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid #d9d9d9;
+}

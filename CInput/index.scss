@@ -1,0 +1,146 @@
+.CInput {
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-1);
+  transition: all 0.1s;
+  overflow: hidden;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 11px;
+  border: 1px solid var(--line-2);
+  > svg {
+    color: var(--text-3);
+    flex-shrink: 0;
+  }
+  &:focus-within {
+    border-color: var(--line-3);
+  }
+  &.CInput-disabled {
+    background: var(--bg-6);
+    cursor: not-allowed;
+    color: var(--text-4);
+  }
+  > .CInput-input {
+    outline: none;
+    border: none;
+    background: transparent;
+    flex: 1;
+    min-width: 0;
+    padding: 8.5px 0;
+    &::placeholder {
+      color: var(--text-3);
+    }
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+  &.CInput-size-small {
+    font-size: 12px;
+    padding: 0 11px;
+    > .CInput-input {
+      padding: 6px 0;
+    }
+  }
+  &.CInput-size-large {
+    font-size: 16px;
+    padding: 0 15px;
+    border-radius: 12px;
+
+    > .CInput-input {
+      padding: 15px 0;
+    }
+  }
+  &.CInput-prefix {
+    > .CInput-input {
+      padding-left: 8px;
+    }
+  }
+  &.CInput-prefix {
+    > .CInput-input {
+      padding-right: 8px;
+    }
+  }
+  &.CInput-mode-grey {
+    background: var(--bg-5);
+    border-color: transparent;
+    &:focus-within {
+      background: transparent;
+      border-color: var(--line-3);
+    }
+  }
+}
+
+.ant-form-item-has-error {
+  .CInput:not(.CInput-disabled) {
+    border: 1px solid var(--red);
+    background: transparent;
+  }
+}
+
+.TCaptchaInput {
+  display: inline-flex;
+  align-items: center;
+}
+
+.PhoneInput {
+  width: 100%;
+}
+
+.MailInput {
+  width: 100%;
+}
+
+.AccountInput {
+  width: 100%;
+}
+
+.PasswordInput {
+  width: 100%;
+}
+
+.CTextArea {
+  > .CInput {
+    display: block;
+    .CTextArea-textarea {
+      width: 100%;
+      height: 83px;
+      resize: none;
+    }
+  }
+  > .CTextArea-count {
+    color: var(--text-3);
+  }
+}
+
+.NumberInput {
+  .NumberInput-controls {
+    color: var(--text-3);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    > svg {
+      width: 15px;
+      height: 15px;
+      &:hover {
+        background: var(--bg-5);
+      }
+    }
+  }
+}
+
+.CInputNumber {
+  box-shadow: none;
+  background: var(--bg-5);
+  border-color: var(--bg-1);
+  .ant-input-number-handler-wrap {
+    > span {
+      min-height: 50%;
+      max-height: 50%;
+      &:hover {
+        min-height: 50%;
+        max-height: 50%;
+      }
+    }
+  }
+}

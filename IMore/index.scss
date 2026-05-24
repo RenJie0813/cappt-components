@@ -1,0 +1,19 @@
+.IMore {
+  font-size: 16px;
+  color: var(--red);
+  &:hover,
+  &:focus,
+  &:visited {
+    color: var(--red);
+  }
+  .IMore-icon {
+    font-size: 1.5em;
+    vertical-align: -6px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .IMore {
+    font-size: 14px;
+  }
+}

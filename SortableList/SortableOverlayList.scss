@@ -1,0 +1,9 @@
+.SortableOverlayList {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.SortableOverlayItem {
+  content-visibility: auto;
+}

@@ -1,0 +1,213 @@
+ul.IPagination.ant-pagination {
+  gap: 8px;
+  align-items: center;
+
+  .IPagination-next,
+  .IPagination-prev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+
+  .ant-pagination-prev:not(.ant-pagination-disabled) .IPagination-prev:hover,
+  .ant-pagination-next:not(.ant-pagination-disabled) .IPagination-next:hover {
+    background-color: var(--bg-5);
+  }
+
+  .IPagination-jump-prev,
+  .IPagination-jump-next {
+    width: 28px;
+    height: 28px;
+    padding: 8px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    cursor: pointer;
+
+    svg {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 12px;
+      height: 12px;
+      transition: opacity 0.2s ease;
+    }
+
+    &.IPagination-jump-prev svg:nth-child(2) {
+      transform: translate(-50%, -50%) rotate(180deg);
+    }
+
+    // 默认显示第一个图标（More）
+    svg:nth-child(1) {
+      opacity: 1;
+    }
+    svg:nth-child(2) {
+      opacity: 0;
+    }
+
+    &:hover {
+      background-color: var(--bg-5);
+
+      // hover 时切换为第二个图标（QuickJumpNext）
+      svg:nth-child(1) {
+        opacity: 0;
+      }
+      svg:nth-child(2) {
+        opacity: 1;
+      }
+    }
+  }
+
+  .ant-pagination-item {
+    display: flex;
+    width: 28px;
+    height: 28px;
+    padding: 5px 0;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+
+    a {
+      color: var(--text-2);
+      font-size: 12px;
+    }
+    &.ant-pagination-item-active {
+      border-radius: 6px;
+      background: var(--brand, #ffd621);
+      a {
+        color: var(--text-1);
+        font-weight: 400;
+      }
+    }
+  }
+  &.ant-pagination-mini:not(.ant-pagination-disabled) .ant-pagination-item:not(.ant-pagination-item-active):hover {
+    background-color: var(--bg-5);
+  }
+  &.ant-pagination-mini:not(.ant-pagination-disabled)
+    .ant-pagination-prev:not(.ant-pagination-disabled):hover
+    .ant-pagination-item-link,
+  &.ant-pagination-mini:not(.ant-pagination-disabled)
+    .ant-pagination-next:not(.ant-pagination-disabled):hover
+    .ant-pagination-item-link {
+    background-color: var(--bg-5);
+  }
+  .ant-pagination-disabled .ant-pagination-item-link {
+    color: var(--text-4);
+  }
+  .ant-pagination-jump-next,
+  .ant-pagination-jump-prev {
+    height: 28px;
+    line-height: 28px;
+    min-width: 28px;
+  }
+
+  .ant-pagination-next,
+  .ant-pagination-prev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+  }
+
+  // 跳转输入框
+  .ant-pagination-options {
+    display: flex;
+    align-items: center;
+    .ant-pagination-options-quick-jumper {
+      height: 28px;
+      color: var(--text-2);
+      font-size: 12px;
+    }
+    .ant-pagination-options-quick-jumper input {
+      border: none;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--bg-5, rgba(3, 7, 26, 0.04));
+      font-size: 12px;
+    }
+    .ant-pagination-options-quick-jumper input:hover {
+      border-color: var(--bg-5, rgba(3, 7, 26, 0.04));
+    }
+    .ant-pagination-options-quick-jumper input:focus,
+    .ant-pagination-options-quick-jumper input:focus-within {
+      border-color: var(--bg-5, rgba(3, 7, 26, 0.04));
+      box-shadow: none;
+    }
+
+    // page / 页 选择器
+    .ant-select-outlined:not(.ant-select-disabled):not(.ant-select-customize-input):not(
+        .ant-pagination-size-changer
+      ):hover
+      .ant-select-selector {
+      border-color: var(--line-2);
+    }
+
+    .ant-select-single.ant-select-show-arrow .ant-select-selection-item {
+      padding-inline-end: 0;
+      font-size: 12px;
+      color: var(--text-2);
+    }
+
+    .ant-select-single.ant-select-show-arrow .ant-select-arrow {
+      svg {
+        path {
+          fill: var(--text-2);
+        }
+      }
+    }
+
+    .ant-select-single.ant-select-open .ant-select-selection-item {
+      color: var(--text-2);
+      font-weight: 500;
+    }
+    .ant-select-focused.ant-select-outlined:not(.ant-select-disabled):not(.ant-select-customize-input):not(
+        .ant-pagination-size-changer
+      )
+      .ant-select-selector {
+      border-color: #d9d9d9;
+      box-shadow: none;
+    }
+
+    .ant-select {
+      width: 84px;
+      height: 28px;
+
+      &:not(.ant-select-customize-input) .ant-select-selector {
+        border-radius: 6px;
+        background: var(--bg-5, rgba(3, 7, 26, 0.04));
+        border: none;
+        padding: 0 8px;
+      }
+      .ant-select-dropdown {
+        padding: 8px;
+        border-radius: 12px;
+        border: 1px solid var(--line-1);
+        background: var(--bg-1);
+        width: 84px;
+
+        /* 下拉框投影 */
+        box-shadow: 0 20px 60px 0 rgba(0, 0, 0, 0.1);
+
+        .ant-select-item {
+          padding: 7px;
+          border-radius: 6px;
+          font-size: 12px;
+
+          .ant-select-item-option-content {
+            font-size: 12px;
+          }
+        }
+        .ant-select-item-option-selected {
+          background-color: var(--bg-5);
+        }
+      }
+    }
+  }
+}

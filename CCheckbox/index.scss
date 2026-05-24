@@ -1,0 +1,42 @@
+.CCheckbox {
+  &.ant-checkbox-wrapper {
+    color: var(--text-2);
+  }
+  span.ant-checkbox-inner {
+    border-color: var(--line-3);
+  }
+  &.ant-checkbox-wrapper:not(.ant-checkbox-wrapper-disabled):hover
+    .ant-checkbox-checked:not(.ant-checkbox-disabled)
+    .ant-checkbox-inner,
+  .ant-checkbox-checked .ant-checkbox-inner {
+    background-color: var(--bg-9);
+    border-color: var(--line-1);
+  }
+  &.ant-checkbox-wrapper:not(.ant-checkbox-wrapper-disabled):hover .ant-checkbox-inner,
+  &.ant-checkbox-wrapper:not(.ant-checkbox-wrapper-disabled):hover
+    .ant-checkbox-checked:not(.ant-checkbox-disabled):after,
+  .ant-checkbox:not(.ant-checkbox-disabled):hover .ant-checkbox-inner,
+  .ant-checkbox-checked:after {
+    border-color: var(--line-3);
+  }
+  .ant-checkbox .ant-checkbox-inner:after {
+    border-color: var(--black);
+  }
+  .ant-checkbox-indeterminate:hover .ant-checkbox-inner,
+  .ant-checkbox-indeterminate .ant-checkbox-inner {
+    background-color: var(--brand) !important;
+    border-color: var(--line-1) !important;
+    &::after {
+      height: 2px;
+      background-color: var(--black);
+    }
+  }
+  span.ant-checkbox {
+    @media screen and (max-width: 720px) {
+      .ant-checkbox-inner {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+}

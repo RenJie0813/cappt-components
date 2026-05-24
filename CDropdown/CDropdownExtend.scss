@@ -1,0 +1,12 @@
+div.CDropdownExtend-overlay.ant-dropdown {
+  min-width: 140px;
+
+  > .ant-dropdown-menu {
+    background: var(--bg-4);
+
+    .CDropdownExtend-overlay-header,
+    .CDropdownExtend-overlay-footer {
+      padding: 6px 12px;
+    }
+  }
+}

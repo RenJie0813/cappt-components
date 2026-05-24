@@ -1,0 +1,19 @@
+.CGuideGif {
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  background-image: url('./circle.png');
+  // background-image: url('./generate.gif');
+  //animation: frames-ai-gc 2s steps(40) infinite;
+}
+
+// @keyframes frames-ai-gc {
+// from {
+//   background-position: 0px;
+// }
+// to {
+//   background-position: -2880px;
+// }
+// }
